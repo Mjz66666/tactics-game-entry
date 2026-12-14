@@ -1,0 +1,3 @@
+export const W=1280,H=800,CELL=64,OX=64,OY=124,COLS=10,ROWS=8;
+export const COLORS={bg:'#10191d',panel:'#19272b',line:'#304248',text:'#e8eee8',muted:'#9aada9',cyan:'#5de0cb',gold:'#f2c46d',red:'#f27e69',blue:'#78bde0',green:'#9cdc83'};
+export const CLASS={vanguard:{label:'BREACHER',color:'#e5a856',shape:'diamond',hp:10,move:4,range:1,dmg:4,ability:'PUSH'},lancer:{label:'LANCER',color:'#65c8bd',shape:'bar',hp:8,move:3,range:4,dmg:3,ability:'MARK'},medic:{label:'FIELD TECH',color:'#8eb7e4',shape:'plus',hp:8,move:3,range:3,dmg:2,ability:'PATCH'},scout:{label:'RANGER',color:'#c3d87c',shape:'wedge',hp:7,move:5,range:3,dmg:3,ability:'DASH'}};

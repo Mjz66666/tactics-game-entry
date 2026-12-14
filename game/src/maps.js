@@ -1,0 +1,5 @@
+const base=(name,subtitle,round,terrain,enemies)=>({name,subtitle,round,terrain,enemies});
+export const MAPS=[
+base('GLASS MARSH','RELAY SITE 01 · LOW SIGNAL',1,{cover:[[4,2],[5,2],[4,5],[5,5]],high:[[7,1],[7,2]],block:[[2,3],[2,4]],hazard:[[6,4]],objective:[[8,3]]},[{id:'e1',type:'raider',x:7,y:3,hp:7,max:7},{id:'e2',type:'raider',x:8,y:5,hp:7,max:7},{id:'e3',type:'sentry',x:6,y:1,hp:6,max:6}]),
+base('IRON ORCHARD','RELAY SITE 02 · HEAT RISING',2,{cover:[[3,2],[3,5],[6,3]],high:[[8,1],[8,2],[7,2]],block:[[5,3],[5,4],[2,4]],hazard:[[4,6],[7,5]],objective:[[8,4]]},[{id:'e1',type:'raider',x:7,y:3,hp:8,max:8},{id:'e2',type:'sentry',x:8,y:5,hp:7,max:7},{id:'e3',type:'raider',x:6,y:1,hp:8,max:8},{id:'e4',type:'brute',x:9,y:3,hp:11,max:11}]),
+base('THE QUIET ENGINE','RELAY SITE 03 · BLACKOUT CORE',3,{cover:[[4,1],[4,6],[6,2],[6,5]],high:[[8,1],[8,2]],block:[[3,3],[3,4],[5,3],[5,4]],hazard:[[7,4],[8,5]],objective:[[8,3]]},[{id:'e1',type:'sentry',x:7,y:2,hp:9,max:9},{id:'e2',type:'brute',x:8,y:4,hp:13,max:13},{id:'e3',type:'raider',x:6,y:1,hp:9,max:9},{id:'e4',type:'raider',x:9,y:5,hp:9,max:9},{id:'e5',type:'sentry',x:6,y:6,hp:8,max:8}])];
